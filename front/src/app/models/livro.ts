@@ -1,0 +1,20 @@
+export interface Livro {
+    id: number,
+    titulo: string,
+    subtitulo?: string | null,
+    autor?: string | null,
+    editora?: string | null,
+    isbn?: string | null,
+    descricao?: string | null,
+    idioma?: string | null,
+    ano_publicacao: number,
+    paginas: number,
+    preco: number,
+    estoque: number,
+    desconto:number,
+    disponivel: boolean,
+    dimensoes?: string | null,
+    peso: number,
+    capa?: string | null,
+    capa_url?: string | null
+}
